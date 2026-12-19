@@ -52,7 +52,7 @@ const TaskBody: FC<TaskBodyProps> = ({ task, ExitCallBack }) => {
     const isAddOrUpdate = task == null;
 
     const DeleteTask = () => {
-        RemoveTaskById(task?.Id!, (status: number) => {
+        RemoveTaskById(task?.Id!, () => {
             ExitCallBack();
         });
     };

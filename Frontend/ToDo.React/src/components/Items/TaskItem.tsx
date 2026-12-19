@@ -11,7 +11,7 @@ interface TaskItemProps {
     changeSelectedTasks: (task: Task, isAdd: Boolean) => void;
 }
 
-const TaskItem: FC<TaskItemProps> = ({ task, clickCallBack, changeSelectedTasks, ...props }) => {
+const TaskItem: FC<TaskItemProps> = ({ task, clickCallBack, changeSelectedTasks }) => {
     const NAMEMAXSIZE = 8;
     const DESCMAXSIZE = 20;
     const DESCLINEMAXSIZE = 12;

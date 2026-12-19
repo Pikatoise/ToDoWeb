@@ -16,7 +16,7 @@
 
 ToDoWeb состоит из клиента на React и API на ASP.NET Core с базой PostgreSQL. У каждого профиля свои задачи и папки. На доске видны сроки, а цветные отметки различают задачи в работе, выполненные и проваленные.
 
-Клиент использует React 18 и Vite 4 с компонентами shadcn/ui. API использует ASP.NET Core 6 и Entity Framework Core 7 с провайдером Npgsql.
+Клиент использует React 18 и Vite 7 с компонентами shadcn/ui. API использует ASP.NET Core 6 и Entity Framework Core 7 с провайдером Npgsql.
 
 ## Возможности
 

@@ -16,7 +16,7 @@
 
 ToDoWeb pairs a React client with an ASP.NET Core API backed by PostgreSQL. Each profile has its own tasks and folders. The task board shows deadlines and uses color to distinguish in-progress, completed, and failed tasks.
 
-The client uses React 18 and Vite 4 with shadcn/ui components. The API uses ASP.NET Core 6 and Entity Framework Core 7 with the Npgsql provider.
+The client uses React 18 and Vite 7 with shadcn/ui components. The API uses ASP.NET Core 6 and Entity Framework Core 7 with the Npgsql provider.
 
 ## Features
 

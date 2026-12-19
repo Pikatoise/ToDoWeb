@@ -29,7 +29,7 @@ npm.cmd ci
 npm.cmd run dev -- --host localhost --port 5173 --strictPort
 ```
 
-Open [http://localhost:5173](http://localhost:5173). The client expects its API at `http://localhost:5038`. The branch's `npm run build` command fails on unused TypeScript parameters. The Vite development server works with the existing source.
+Open [http://localhost:5173](http://localhost:5173). The client expects its API at `http://localhost:5038`. To type-check and build the client for production, run `npm run build` in `Frontend/ToDo.React`.
 
 ## Usage
 
